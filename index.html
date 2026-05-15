@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Для тебя ❤️</title>
+    <!-- Подключаем красивый шрифт -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Фоновые плавающие элементы -->
+    <div class="bg-hearts" id="bgHearts"></div>
+
+    <div class="card">
+        <h1 class="title">У меня есть для тебя сюрприз...</h1>
+        <p class="subtitle">Нажми на кнопку ниже</p>
+        
+        <button id="loveBtn" class="btn">
+            <span>Открыть</span>
+            <div class="heart-icon">❤️</div>
+        </button>
+    </div>
+
+    <!-- Контейнер для финального сообщения и эффектов -->
+    <div id="finalMessage" class="final-message hidden">
+        <h2>Я тебя люблю!</h2>
+        <p>Ты — самое лучшее, что есть в моей жизни.</p>
+    </div>
+
+    <canvas id="confettiCanvas"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>
